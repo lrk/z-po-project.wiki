@@ -16,12 +16,12 @@ I will not be responsible if you harm or broke your device / computer / cat or d
 
 
 ## OP-Z internals
-- [Hardware details](Hardware details)
-- [Sound engines and plugs](Sound engines and plugs)
+- [Hardware details](Hardware-Details)
+- [Sound engines and plugs](Sound-engines-and-Plugs)
 
 ## File formats
-- [Project file format](Project file format)
-- [User presets file format - WIP](User presets file format)
+- [Project file format](Project-file-format)
+- [User presets file format - WIP](User-presets-file-format)
 
 
 ## External resources
