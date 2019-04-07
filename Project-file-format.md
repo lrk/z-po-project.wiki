@@ -39,7 +39,7 @@ Unless stated otherwise, offsets are relative to the start of the described part
 
 | Offset | Size | Type | Name | Description |
 |:------:|:-----:|------|------|-------------|
-| 0 | 4 | UINT32 | Firmware version | seem to be related to the firmware version number from under which the project was created. See below |
+| 0 | 4 | UINT32 | File ID | seem to be always the same number: 0x00000049 |
 | 4 | 512 | Pattern chain[16] | Saved pattern chains  | Array of saved pattern chains |
 | 516 | 1 | UINT8 | Drum level | Mixer's drum group level |
 | 517 | 1 | UINT8 | Synth level | Mixer's synth group level |
@@ -52,15 +52,6 @@ Unless stated otherwise, offsets are relative to the start of the described part
 | 567 | 1 | UINT8 | Metronome sound | Metronome sound selection from 0x00 to 0xFF. Values might be mapped with some linear interpolated indexes |
 | 568 | 4 | UINT32 (?) | unknown | unknown, mostly 0x000000FF |
 | 572 | 342272 | Pattern[16] | Patterns | Pattern chunks |
-
-### Known Firmware version values
-
-The first 4 bytes of the file seem to be related to the firmware version.
-Here is a list of known values and related firmware version.
-
-| Firmware version | Value |
-|:----------------:|:-----:|
-| 1.1.17 | 0x00000049 |
 
 ## Pattern chunk
 
