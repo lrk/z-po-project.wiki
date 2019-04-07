@@ -160,12 +160,27 @@ Size: 8 bytes
 
 ### Notes ordering
 
-**Notes:**
-- T mean track with the track number from 1 to 16 : T1 for track 1, T2 for track 2.
-- S mean step with the step number from 1 to 16: S1 for step 1, S2 for step 2.
-- Each drum track (from track 1 to 4) can have two notes played at the same time.
-- Each Synth track can have four notes played at the same time.
+There is 55 notes chunk available per step for all tracks.
+They are mapped like this:
 
+| Notes offsets | Track | Max notes per step |
+|:------:|:-----:|:-----:|
+| 0 - 1  | Kick | 2 |
+| 2 - 3 | Snare | 2 |
+| 4 - 5 | HHat | 2 |
+| 6 - 7 | SFX | 2 |
+| 8 - 11 | Bass | 4 |
+| 12 - 15 | Lead | 4 |
+| 16 - 23 | Arp | 8 |
+| 24 - 27 | Chord | 4 |
+| 28 | FX1 | 1 |
+| 29 | FX2 | 1 |
+| 30 | Tape | 1 |
+| 31 - 34 | Master | 4 |
+| 35 - 40 | Perform | 6 |
+| 41 - 46 | Module | 6 |
+| 47 - 50 | Lights | 4 |
+| 51 - 54 | Video | 4 |
 
 ## Step chunk
 
