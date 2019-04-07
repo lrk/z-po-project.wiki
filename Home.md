@@ -28,3 +28,4 @@ I will not be responsible if you harm or broke your device / computer / cat or d
 
 - [OP-Z Teardown](http://boulderhackerspace.com/2018/10/31/teenage-engineering-op-z-teardown/)
 - [OP-Z Midi protocol SysEx](https://github.com/hyphz/opzdoc/wiki/MIDI-Protocol)
+- [OP-1/OP-Z AIFF headers](https://github.com/operator1/op1/wiki/Op-1-Application-Chunk-format)
